@@ -48,47 +48,65 @@
                 <div class="activity-pic-gallery">
                     <div class="gallery-container">
                         <div class="gallery">
-                            <div class="index">1/5</div>
-                            <img class="pic" src="news-1/summer0.jpg">
+                            <div class="index">1/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer0.jpg" alt="Arvin with Aeri at the summer school">
+                            </button>
                             <p class="caption-text">with Aeri</p>
                         </div>
                         <div class="gallery">
-                            <div class="index">2/5</div>
-                            <img class="pic" src="news-1/summer1.jpg">
+                            <div class="index">2/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer1.jpg" alt="Another photo with Aeri at the summer school">
+                            </button>
                             <p class="caption-text">with Aeri</p>
                         </div>
                         <div class="gallery">
-                            <div class="index">3/5</div>
-                            <img class="pic" src="news-1/summer2.jpg">
+                            <div class="index">3/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer2.jpg" alt="Running models in Google Colab">
+                            </button>
                             <p class="caption-text">Running the models ourselves through carefully curated Google Colab notebooks &mdash; not just watching slides.</p>
                         </div>
                         <div class="gallery">
-                            <div class="index">4/5</div>
-                            <img class="pic" src="news-1/summer3.jpg">
+                            <div class="index">4/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer3.jpg" alt="YOLO crack detection training session">
+                            </button>
                             <p class="caption-text">Training YOLO for crack detection, where training data, prediction, loss, and overfitting finally connected to a real task.</p>
                         </div>
                         <div class="gallery">
-                            <div class="index">5/5</div>
-                            <img class="pic" src="news-1/summer4.jpg">
+                            <div class="index">5/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer4.jpg" alt="SUNY Korea AI Summer School photo 5">
+                            </button>
                             <p class="caption-text">Thank you to the professors, TAs, industry speakers, and SUNY Korea for five days of learning and growth. &#10084;&#65039;</p>
                         </div>
                         <div class="gallery">
-                            <div class="index">5/5</div>
-                            <img class="pic" src="news-1/summer5.jpg">
+                            <div class="index">6/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer5.jpg" alt="SUNY Korea AI Summer School photo 6">
+                            </button>
                             <p class="caption-text">Thank you to the professors, TAs, industry speakers, and SUNY Korea for five days of learning and growth. &#10084;&#65039;</p>
                         </div>
                         <div class="gallery">
-                            <div class="index">5/5</div>
-                            <img class="pic" src="news-1/summer6.jpg">
+                            <div class="index">7/7</div>
+                            <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                <img class="pic" src="news-1/summer6.jpg" alt="SUNY Korea AI Summer School photo 7">
+                            </button>
                             <p class="caption-text">Thank you to the professors, TAs, industry speakers, and SUNY Korea for five days of learning and growth. &#10084;&#65039;</p>
                         </div>
                     </div>
-                    <div style="text-align:center">
-                        <span class="dot" onclick="currentSlide(1)"></span>
-                        <span class="dot" onclick="currentSlide(2)"></span>
-                        <span class="dot" onclick="currentSlide(3)"></span>
-                        <span class="dot" onclick="currentSlide(4)"></span>
-                        <span class="dot" onclick="currentSlide(5)"></span>
+                    <div class="gallery-controls" role="group" aria-label="Choose a gallery image">
+                        <button type="button" onclick="plusSlide(-1)">Previous</button>
+                        <button type="button" class="dot" onclick="currentSlide(1)" aria-label="Show image 1: Arvin with Aeri at the summer school">1</button>
+                        <button type="button" class="dot" onclick="currentSlide(2)" aria-label="Show image 2: Another photo with Aeri at the summer school">2</button>
+                        <button type="button" class="dot" onclick="currentSlide(3)" aria-label="Show image 3: Running models in Google Colab">3</button>
+                        <button type="button" class="dot" onclick="currentSlide(4)" aria-label="Show image 4: YOLO crack detection training session">4</button>
+                        <button type="button" class="dot" onclick="currentSlide(5)" aria-label="Show image 5: SUNY Korea AI Summer School photo 5">5</button>
+                        <button type="button" class="dot" onclick="currentSlide(6)" aria-label="Show image 6: SUNY Korea AI Summer School photo 6">6</button>
+                        <button type="button" class="dot" onclick="currentSlide(7)" aria-label="Show image 7: SUNY Korea AI Summer School photo 7">7</button>
+                        <button type="button" class="gallery-photo-navigation" onclick="plusSlide(1)">Next</button>
                     </div>
                 </div>
                 <div class="activity-description">
@@ -122,11 +140,7 @@
                 </div>
             </div>
         </div>
+        <script src="navigation.js"></script>
+        <script src="gallery.js"></script>
     </body>
-    <script src="navigation.js"></script>
-    <script src="gallery.js"></script>
-    <script>
-        // Auto-advance the gallery every 4 seconds
-        setInterval(() => plusSlide(1), 4000);
-    </script>
 </html>
