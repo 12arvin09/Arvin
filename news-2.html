@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Arvin — Stereo Depth Estimation</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="trial3-styles-header.css"/>
+        <link rel="stylesheet" href="activity-styles.css"/>
+        <style>
+            .activity-name-name {
+                max-width: 1000px;
+                padding: 0 20px;
+            }
+
+            .gallery .pic {
+                height: auto;
+                aspect-ratio: 3 / 2;
+                object-fit: contain;
+                background: #091b25;
+            }
+
+            .gallery-photo {
+                display: block;
+                width: 100%;
+                border: 0;
+                padding: 0;
+                border-radius: 16px;
+                background: transparent;
+                cursor: pointer;
+            }
+
+            .gallery-controls {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 4px;
+                margin-top: 12px;
+            }
+
+            .gallery-controls button {
+                min-width: 44px;
+                min-height: 44px;
+                border: 1px solid var(--color-cyan);
+                border-radius: 8px;
+                padding: 0 10px;
+                background: var(--color-navy);
+                color: var(--color-accent);
+                font: 600 14px "Raleway", sans-serif;
+                cursor: pointer;
+            }
+
+            .gallery-controls button.dot {
+                width: auto;
+                height: auto;
+                margin: 0;
+            }
+
+            .gallery-controls button:hover,
+            .gallery-controls button.active {
+                background: var(--color-accent);
+                color: var(--color-navy);
+            }
+
+            .gallery-photo:focus-visible,
+            .gallery-controls button:focus-visible {
+                outline: 2px solid var(--color-accent);
+                outline-offset: 3px;
+            }
+        </style>
+    </head>
+    <body style="background-color:rgb(0, 0, 0);
+                min-height: 100vh;
+                padding-top: 100px;
+                margin:0;
+                ">
+        <div class="full-homepage">
+            <div class="header">
+                <div class="name">
+                    <p class="name-edit">Arvin Munkh-Ochir's Hub</p>
+                </div>
+
+                <div class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+
+
+                <div class="links-right">
+                    <a href="index.html"><button class="home">HOME</button></a>
+                    <a href="news.html"><button class="home">ALL NEWS</button></a>
+                    <a href="publications.html"><button class="home">PROJECTS IN ECE</button></a>
+
+                </div>
+            </div>
+
+            <main>
+                <div class="activity-name">
+                    <h1 class="activity-name-name">A Comparative Study of Disparity Refinement Methods for Stereo Depth Estimation</h1>
+                </div>
+                <div class="activity">
+                    <div class="activity-pic-gallery">
+                        <div class="gallery-container">
+                            <div class="gallery">
+                                <div class="index">1/5</div>
+                                <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                    <img class="pic" src="news-2/arvin.jpg" alt="Group photo at SUNY Korea">
+                                </button>
+                                <p class="caption-text">Group photo at SUNY Korea.</p>
+                            </div>
+                            <div class="gallery">
+                                <div class="index">2/5</div>
+                                <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                    <img class="pic" src="news-2/arvin2.jpg" alt="Arvin looking down at a laptop at the lectern">
+                                </button>
+                                <p class="caption-text">At the lectern during the presentation.</p>
+                            </div>
+                            <div class="gallery">
+                                <div class="index">3/5</div>
+                                <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                    <img class="pic" src="news-2/arvin3.jpg" alt="Arvin gesturing while speaking at the lectern">
+                                </button>
+                                <p class="caption-text">Presenting at SUNY Korea.</p>
+                            </div>
+                            <div class="gallery">
+                                <div class="index">4/5</div>
+                                <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                    <img class="pic" src="news-2/comparison.jpg" alt="Four colored 3D point clouds comparing raw SGM, masked median, joint bilateral, and ground truth">
+                                </button>
+                                <p class="caption-text">3D reconstructions from the three disparity estimates alongside the ground truth.</p>
+                            </div>
+                            <div class="gallery">
+                                <div class="index">5/5</div>
+                                <button type="button" class="gallery-photo" onclick="plusSlide(1); document.querySelector('.gallery-photo-navigation').focus()" aria-label="Show next gallery image">
+                                    <img class="pic" src="news-2/image.jpg" alt="Blue disparity visualization with red and yellow edges">
+                                </button>
+                                <p class="caption-text">Cover image from the Wolfram Community essay.</p>
+                            </div>
+                        </div>
+                        <div class="gallery-controls" role="group" aria-label="Choose a gallery image">
+                            <button type="button" onclick="plusSlide(-1)">Previous</button>
+                            <button type="button" class="dot" onclick="currentSlide(1)" aria-label="Show image 1: Group photo at SUNY Korea">1</button>
+                            <button type="button" class="dot" onclick="currentSlide(2)" aria-label="Show image 2: Arvin looking down at a laptop at the lectern">2</button>
+                            <button type="button" class="dot" onclick="currentSlide(3)" aria-label="Show image 3: Arvin gesturing while speaking at the lectern">3</button>
+                            <button type="button" class="dot" onclick="currentSlide(4)" aria-label="Show image 4: Four colored 3D point clouds comparing raw SGM, masked median, joint bilateral, and ground truth">4</button>
+                            <button type="button" class="dot" onclick="currentSlide(5)" aria-label="Show image 5: Blue disparity visualization with red and yellow edges">5</button>
+                            <button type="button" class="gallery-photo-navigation" onclick="plusSlide(1)">Next</button>
+                        </div>
+                    </div>
+                    <div class="activity-description">
+                        <p class="activity-description-text">I wrote this essay to see how far I could get with classical stereo vision in the <span class="highlight">Wolfram Language</span>. I wanted to understand what happens between finding the same point in two images and deciding how far away that point is.</p>
+                        <p class="activity-description-text">I started with one stereo pair from the <span class="highlight">New Tsukuba Stereo Dataset</span>. I built a disparity map using Census matching and eight-direction Semi-Global Matching, then applied masked median filtering and joint bilateral filtering independently to the same map. Using the same starting point made it easier to see what each filter changed.</p>
+                        <p class="activity-description-text">The result I found most interesting was that the filters improved different measures. <span class="highlight">Masked median filtering</span> left the fewest pixels with disparity errors larger than one pixel, but its average depth error rose slightly. <span class="highlight">Joint bilateral filtering</span> had the lowest average disparity and depth errors for this pair.</p>
+                        <p class="activity-description-text">Seeing those measures move in different directions changed how I read the disparity maps. A cleaner-looking map could still give a less accurate depth estimate. Reconstructing the scene as a point cloud and comparing it with the reference helped me connect the numbers back to the scene.</p>
+                        <p class="activity-description-text">The <span class="highlight">Wolfram Community Editorial Board</span> selected the essay for Staff Picks. The original post includes the notebook, the disparity maps, and the 3D reconstructions.</p>
+                        <p class="activity-description-text">I am grateful to <span class="highlight">Junseo Lee, the Wolfram Club, Professor Fran&ccedil;ois Rameau, and Professor Byungkon Kang</span> for their support throughout this project.</p>
+                        <a class="activity-description-text" href="https://community.wolfram.com/t/a-comparative-study-of-disparity-refinement-methods-for-stereo-depth-estimation/28724">Read the essay on Wolfram Community</a>
+                    </div>
+                </div>
+            </main>
+        </div>
+        <script src="navigation.js"></script>
+        <script src="gallery.js"></script>
+    </body>
+</html>
