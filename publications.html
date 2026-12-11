@@ -6,7 +6,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="trial3-styles-header.css"/>
+        <link rel="stylesheet" href="trial3-styles-header.css?v=2"/>
 
         <style>
             html { scroll-behavior: smooth; }
@@ -142,33 +142,6 @@
                 color: inherit;
             }
 
-            .essay-preview{
-                display: flex;
-                flex: 1;
-                flex-direction: column;
-                justify-content: center;
-                gap: 12px;
-                padding: 32px 16px;
-                font-family: "Raleway", sans-serif;
-                line-height: 1.5;
-            }
-
-            .essay-preview h2{
-                margin: 0;
-                color: var(--color-accent);
-                font-size: 1.25rem;
-            }
-
-            .essay-preview p{
-                margin: 0;
-                color: rgba(255, 255, 255, 0.75);
-            }
-
-            .essay-preview .essay-source{
-                color: var(--color-cyan);
-                font-size: 0.85rem;
-            }
-
             @media (max-width: 1200px)  {
                 .container{
                     gap: 32px;
@@ -195,27 +168,20 @@
             </div>
 
             
-            <div class="links-right">
-                <a href="index.html"><button class="home">HOME</button></a>
-                <a href="publications.html"><button class="home">PROJECTS IN ECE</button></a>
-                
-            </div>        
+            <nav class="links-right" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="resume_arvin.pdf">Download CV</a>
+                <a href="publications.html" aria-current="page">Projects in ECE</a>
+                <a href="course-notes.html">Course Notes</a>
+            </nav>
         </div>
 
         <div class="page-title">
             <h1>Publications &amp; Reports</h1>
-            <p>My essays and engineering project reports.</p>
+            <p>My engineering project reports.</p>
         </div>
 
         <div class="container">
-            <div class="project-preview">
-                <a class="essay-preview" href="https://community.wolfram.com/t/a-comparative-study-of-disparity-refinement-methods-for-stereo-depth-estimation/28724">
-                    <p class="essay-source">Essay · Wolfram Community</p>
-                    <h2>A Comparative Study of Disparity Refinement Methods for Stereo Depth Estimation</h2>
-                    <p>In this essay, I compare methods for refining disparity maps used to estimate depth from stereo images.</p>
-                </a>
-            </div>
-
             <div class="project-preview">
                 <a href="Brain-Computer Interface-Report.pdf" target="_blank">
                     <div class="project-preview-photo-container">

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Notes | Arvin Munkh-Ochir</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="trial3-styles-header.css?v=2">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #02080c;
+            background-image:
+                radial-gradient(ellipse 900px 600px at 12% 8%, rgba(14, 205, 219, 0.14), transparent 60%),
+                radial-gradient(ellipse 900px 600px at 88% 30%, rgba(244, 244, 142, 0.09), transparent 60%),
+                radial-gradient(ellipse 900px 700px at 30% 85%, rgba(64, 132, 255, 0.12), transparent 60%),
+                linear-gradient(rgba(14, 205, 219, 0.07) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(14, 205, 219, 0.07) 1px, transparent 1px);
+            background-size: auto, auto, auto, 48px 48px, 48px 48px;
+            background-attachment: fixed;
+            color: #e2edef;
+            font-family: var(--font-main);
+        }
+
+        main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 148px 24px 64px;
+        }
+
+        .page-intro {
+            margin-bottom: 36px;
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--color-accent);
+            font-size: clamp(2rem, 5vw, 2.6rem);
+            margin: 0 0 16px;
+            text-shadow: 0 0 22px rgba(14, 205, 219, 0.35);
+        }
+
+        h1::after {
+            content: "";
+            display: block;
+            width: 72px;
+            height: 4px;
+            margin: 14px auto 0;
+            border-radius: 3px;
+            background: linear-gradient(90deg, var(--color-cyan), var(--color-accent));
+        }
+
+        .course-description,
+        .course-reflection p {
+            margin: 0;
+            line-height: 1.7;
+            color: #bed0d4;
+        }
+
+        .course-list {
+            display: grid;
+            gap: 14px;
+        }
+
+        .course-card {
+            border: 1px solid rgba(14, 205, 219, 0.23);
+            border-radius: 16px;
+            background: rgba(14, 54, 68, 0.32);
+        }
+
+        .course-card summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 20px;
+            border-radius: inherit;
+            cursor: pointer;
+            list-style: none;
+        }
+
+        .course-card summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .course-card summary:hover,
+        .course-card[open] summary {
+            background: rgba(14, 205, 219, 0.07);
+        }
+
+        .course-card summary:focus-visible {
+            outline: 2px solid var(--color-cyan);
+            outline-offset: 3px;
+        }
+
+        .course-code {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--color-accent);
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .course-description {
+            display: block;
+            font-size: 0.9375rem;
+        }
+
+        .course-card summary::after {
+            content: "";
+            flex: 0 0 8px;
+            height: 8px;
+            margin-inline: 4px;
+            border-right: 2px solid var(--color-cyan);
+            border-bottom: 2px solid var(--color-cyan);
+            transform: rotate(45deg);
+        }
+
+        .course-card[open] summary::after {
+            transform: rotate(225deg);
+        }
+
+        .course-reflection {
+            padding: 18px 20px 22px;
+            border-top: 1px solid rgba(14, 205, 219, 0.16);
+        }
+
+        .course-reflection h2 {
+            margin: 0 0 8px;
+            color: var(--color-accent);
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">
+            <p class="name-edit">Arvin Munkh-Ochir's Hub</p>
+        </div>
+
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+
+        <nav class="links-right" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="resume_arvin.pdf">Download CV</a>
+            <a href="publications.html">Projects in ECE</a>
+            <a href="course-notes.html" aria-current="page">Course Notes</a>
+        </nav>
+    </div>
+    <main>
+        <div class="page-intro">
+            <h1>Course Notes</h1>
+        </div>
+
+        <div class="course-list">
+            <!-- Copy a course-card block to add another course. -->
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">CSE 114</span>
+                        <span class="course-description">Programming fundamentals, from writing your first programs to working with classes and objects.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">CSE 220</span>
+                        <span class="course-description">Computer systems and how programs work at the machine level.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">AMS 210</span>
+                        <span class="course-description">Linear algebra, including vectors, matrices, and systems of equations.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">SUS 206</span>
+                        <span class="course-description">How economic incentives and public policy shape environmental decisions.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">AMS 310</span>
+                        <span class="course-description">Probability distributions, sampling, and statistical inference.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">AMS 161</span>
+                        <span class="course-description">Applied calculus II, covering integration, differential equations, and series.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">ECO 110</span>
+                        <span class="course-description">An introduction to microeconomics and how households and firms make decisions.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">FLM 102</span>
+                        <span class="course-description">How creative choices in film and television communicate meaning.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">PHY 131 &amp; Lab</span>
+                        <span class="course-description">Classical physics I and its companion lab, PHY 133.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">CAR 251</span>
+                        <span class="course-description">Career planning and practical skills for finding jobs, internships, and research opportunities.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+
+            <details class="course-card">
+                <summary>
+                    <span>
+                        <span class="course-code">CSE 214</span>
+                        <span class="course-description">Data structures and algorithms, including stacks, queues, trees, and graphs.</span>
+                    </span>
+                </summary>
+                <div class="course-reflection">
+                    <h2>Reflection</h2>
+                    <p>Reflection coming soon.</p>
+                </div>
+            </details>
+        </div>
+    </main>
+    <script src="navigation.js"></script>
+</body>
+</html>
